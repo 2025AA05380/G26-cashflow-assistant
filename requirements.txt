@@ -1,0 +1,8 @@
+# Python 3.11 or 3.12. Pinned for reproducibility; update only via PR.
+pydantic==2.9.2
+dateparser==1.2.0
+pandas==2.2.3
+streamlit==1.40.1
+openai==1.54.4          # OpenAI-compatible client, used against Ollama's /v1 endpoint
+python-dotenv==1.0.1
+pytest==8.3.3

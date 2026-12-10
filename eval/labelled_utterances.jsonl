@@ -1,0 +1,8 @@
+{"text": "Add rent of 40k on the 5th every month", "intent": "add_transaction", "entities": {"amount_inr": 40000, "date": "2026-12-05", "direction": "outflow", "category": "rent", "recurrence": "monthly"}}
+{"text": "Hotel Lumbini will pay on 4 Jan, not 8 Jan", "intent": "update_transaction", "entities": {"counterparty": "Hotel Lumbini", "date": "2027-01-04"}}
+{"text": "Can I pay salaries on the 30th?", "intent": "check_affordability", "entities": {"category": "salary", "date": "2026-12-30"}}
+{"text": "What's the weather in Hyderabad?", "intent": "out_of_scope", "entities": {}}
+{"text": "just once", "session_status": "collecting_slots", "intent": "provide_info", "entities": {"recurrence": "none"}}
+{"text": "Add a payment to Packwell Packaging", "intent": "add_transaction", "entities": {"direction": "outflow", "counterparty": "Packwell Packaging"}}
+{"text": "Move the Sharma invoice to 22 December", "intent": "update_transaction", "entities": {"counterparty": "Sharma", "date": "2026-12-22"}}
+{"text": "sorry, make it 1.1 lakh", "intent": "update_transaction", "entities": {"amount_inr": 110000, "reference": "it"}}

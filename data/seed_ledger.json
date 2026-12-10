@@ -1,0 +1,141 @@
+{
+  "business": "Chai & Crumbs Bakery (fictional)",
+  "reference_date": "2026-12-01",
+  "opening_balance_inr": 240000,
+  "min_balance_inr": 50000,
+  "horizon_weeks": 8,
+  "transactions": [
+    {
+      "tx_id": "T001",
+      "direction": "inflow",
+      "category": "sales",
+      "amount_inr": 55000,
+      "date": "2026-12-04",
+      "recurrence": "weekly",
+      "end_date": null,
+      "counterparty": null,
+      "description": "Weekly counter sales"
+    },
+    {
+      "tx_id": "T002",
+      "direction": "inflow",
+      "category": "receivable",
+      "amount_inr": 50000,
+      "date": "2026-12-15",
+      "recurrence": "none",
+      "end_date": null,
+      "counterparty": "Sharma Caterers",
+      "description": "Invoice INV-101"
+    },
+    {
+      "tx_id": "T003",
+      "direction": "inflow",
+      "category": "receivable",
+      "amount_inr": 35000,
+      "date": "2027-01-10",
+      "recurrence": "none",
+      "end_date": null,
+      "counterparty": "Sharma Caterers",
+      "description": "Invoice INV-114"
+    },
+    {
+      "tx_id": "T004",
+      "direction": "inflow",
+      "category": "receivable",
+      "amount_inr": 120000,
+      "date": "2027-01-08",
+      "recurrence": "none",
+      "end_date": null,
+      "counterparty": "Hotel Lumbini Grand",
+      "description": "Wedding order INV-108"
+    },
+    {
+      "tx_id": "T005",
+      "direction": "inflow",
+      "category": "sales",
+      "amount_inr": 45000,
+      "date": "2026-12-20",
+      "recurrence": "monthly",
+      "end_date": null,
+      "counterparty": "Techpark Canteen",
+      "description": "Monthly canteen supply contract"
+    },
+    {
+      "tx_id": "T006",
+      "direction": "outflow",
+      "category": "rent",
+      "amount_inr": 40000,
+      "date": "2026-12-05",
+      "recurrence": "monthly",
+      "end_date": null,
+      "counterparty": "Landlord",
+      "description": "Shop rent"
+    },
+    {
+      "tx_id": "T007",
+      "direction": "outflow",
+      "category": "salary",
+      "amount_inr": 210000,
+      "date": "2026-12-30",
+      "recurrence": "monthly",
+      "end_date": null,
+      "counterparty": null,
+      "description": "Staff salaries"
+    },
+    {
+      "tx_id": "T008",
+      "direction": "outflow",
+      "category": "supplier",
+      "amount_inr": 30000,
+      "date": "2026-12-07",
+      "recurrence": "weekly",
+      "end_date": null,
+      "counterparty": "Sri Lakshmi Flour Mills",
+      "description": "Weekly flour and dairy"
+    },
+    {
+      "tx_id": "T009",
+      "direction": "outflow",
+      "category": "utilities",
+      "amount_inr": 18000,
+      "date": "2026-12-10",
+      "recurrence": "monthly",
+      "end_date": null,
+      "counterparty": "Electricity board",
+      "description": "Electricity bill"
+    },
+    {
+      "tx_id": "T010",
+      "direction": "outflow",
+      "category": "loan_emi",
+      "amount_inr": 22500,
+      "date": "2026-12-07",
+      "recurrence": "monthly",
+      "end_date": null,
+      "counterparty": "Bank",
+      "description": "Oven loan EMI"
+    },
+    {
+      "tx_id": "T011",
+      "direction": "outflow",
+      "category": "tax",
+      "amount_inr": 38000,
+      "date": "2026-12-20",
+      "recurrence": "monthly",
+      "end_date": null,
+      "counterparty": "GST",
+      "description": "Monthly GST payment"
+    },
+    {
+      "tx_id": "T012",
+      "direction": "outflow",
+      "category": "equipment",
+      "amount_inr": 65000,
+      "date": "2026-12-12",
+      "recurrence": "none",
+      "end_date": null,
+      "counterparty": "Deccan Ovens Service",
+      "description": "Oven repair"
+    }
+  ]
+}

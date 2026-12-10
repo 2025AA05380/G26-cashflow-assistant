@@ -1,0 +1,14 @@
+%% High-level architecture (DRAFT). Redraw from the final code before submission.
+flowchart LR
+  U[User] --> UI[UI: Streamlit / CLI<br/>M4]
+  UI --> DM[Dialogue Manager<br/>state machine, slots, references,<br/>confirm-before-change — M2]
+  DM --> NLU[NLU<br/>LLM adapter rules/local/lab,<br/>normalizer — M1]
+  NLU -->|NLUResult| DM
+  DM <--> REPO[(SQLite repository<br/>ledger, versions, sessions — M3)]
+  DM --> FE[Forecast engine<br/>expand, project, diff,<br/>affordability — M3]
+  FE -->|ForecastResult / Diff| DM
+  DM -->|ResponsePlan| RG[Response generator<br/>+ numeric guard — M4]
+  RG -->|BotReply| UI
+  LLM[[Ollama: qwen2.5:3b]] -.-> NLU
+  LLM -.-> RG
+  EV[Evaluation harness — M4] -.-> DM

@@ -1,0 +1,542 @@
+{
+  "request": {
+    "start_date": "2026-12-01",
+    "horizon_weeks": 8,
+    "opening_balance_inr": 240000,
+    "min_balance_inr": 50000
+  },
+  "scenarios": {
+    "base": {
+      "note": "Seeded ledger, no changes",
+      "weeks": [
+        {
+          "week_index": 1,
+          "week_start": "2026-12-01",
+          "week_end": "2026-12-07",
+          "opening_inr": 240000,
+          "inflows_inr": 55000,
+          "outflows_inr": 92500,
+          "closing_inr": 202500,
+          "lowest_daily_inr": 202500,
+          "lowest_daily_date": "2026-12-07",
+          "below_min": false
+        },
+        {
+          "week_index": 2,
+          "week_start": "2026-12-08",
+          "week_end": "2026-12-14",
+          "opening_inr": 202500,
+          "inflows_inr": 55000,
+          "outflows_inr": 113000,
+          "closing_inr": 144500,
+          "lowest_daily_inr": 144500,
+          "lowest_daily_date": "2026-12-14",
+          "below_min": false
+        },
+        {
+          "week_index": 3,
+          "week_start": "2026-12-15",
+          "week_end": "2026-12-21",
+          "opening_inr": 144500,
+          "inflows_inr": 150000,
+          "outflows_inr": 68000,
+          "closing_inr": 226500,
+          "lowest_daily_inr": 194500,
+          "lowest_daily_date": "2026-12-15",
+          "below_min": false
+        },
+        {
+          "week_index": 4,
+          "week_start": "2026-12-22",
+          "week_end": "2026-12-28",
+          "opening_inr": 226500,
+          "inflows_inr": 55000,
+          "outflows_inr": 30000,
+          "closing_inr": 251500,
+          "lowest_daily_inr": 226500,
+          "lowest_daily_date": "2026-12-22",
+          "below_min": false
+        },
+        {
+          "week_index": 5,
+          "week_start": "2026-12-29",
+          "week_end": "2027-01-04",
+          "opening_inr": 251500,
+          "inflows_inr": 55000,
+          "outflows_inr": 240000,
+          "closing_inr": 66500,
+          "lowest_daily_inr": 41500,
+          "lowest_daily_date": "2026-12-30",
+          "below_min": true
+        },
+        {
+          "week_index": 6,
+          "week_start": "2027-01-05",
+          "week_end": "2027-01-11",
+          "opening_inr": 66500,
+          "inflows_inr": 210000,
+          "outflows_inr": 110500,
+          "closing_inr": 166000,
+          "lowest_daily_inr": 4000,
+          "lowest_daily_date": "2027-01-07",
+          "below_min": true
+        },
+        {
+          "week_index": 7,
+          "week_start": "2027-01-12",
+          "week_end": "2027-01-18",
+          "opening_inr": 166000,
+          "inflows_inr": 55000,
+          "outflows_inr": 30000,
+          "closing_inr": 191000,
+          "lowest_daily_inr": 166000,
+          "lowest_daily_date": "2027-01-12",
+          "below_min": false
+        },
+        {
+          "week_index": 8,
+          "week_start": "2027-01-19",
+          "week_end": "2027-01-25",
+          "opening_inr": 191000,
+          "inflows_inr": 100000,
+          "outflows_inr": 68000,
+          "closing_inr": 223000,
+          "lowest_daily_inr": 191000,
+          "lowest_daily_date": "2027-01-19",
+          "below_min": false
+        }
+      ],
+      "first_breach_date": "2026-12-30",
+      "lowest_balance_inr": 4000,
+      "lowest_balance_date": "2027-01-07"
+    },
+    "uc2_add_packaging": {
+      "note": "UC2: add one-time outflow 12,000 on 2026-12-18",
+      "weeks": [
+        {
+          "week_index": 1,
+          "week_start": "2026-12-01",
+          "week_end": "2026-12-07",
+          "opening_inr": 240000,
+          "inflows_inr": 55000,
+          "outflows_inr": 92500,
+          "closing_inr": 202500,
+          "lowest_daily_inr": 202500,
+          "lowest_daily_date": "2026-12-07",
+          "below_min": false
+        },
+        {
+          "week_index": 2,
+          "week_start": "2026-12-08",
+          "week_end": "2026-12-14",
+          "opening_inr": 202500,
+          "inflows_inr": 55000,
+          "outflows_inr": 113000,
+          "closing_inr": 144500,
+          "lowest_daily_inr": 144500,
+          "lowest_daily_date": "2026-12-14",
+          "below_min": false
+        },
+        {
+          "week_index": 3,
+          "week_start": "2026-12-15",
+          "week_end": "2026-12-21",
+          "opening_inr": 144500,
+          "inflows_inr": 150000,
+          "outflows_inr": 80000,
+          "closing_inr": 214500,
+          "lowest_daily_inr": 194500,
+          "lowest_daily_date": "2026-12-15",
+          "below_min": false
+        },
+        {
+          "week_index": 4,
+          "week_start": "2026-12-22",
+          "week_end": "2026-12-28",
+          "opening_inr": 214500,
+          "inflows_inr": 55000,
+          "outflows_inr": 30000,
+          "closing_inr": 239500,
+          "lowest_daily_inr": 214500,
+          "lowest_daily_date": "2026-12-22",
+          "below_min": false
+        },
+        {
+          "week_index": 5,
+          "week_start": "2026-12-29",
+          "week_end": "2027-01-04",
+          "opening_inr": 239500,
+          "inflows_inr": 55000,
+          "outflows_inr": 240000,
+          "closing_inr": 54500,
+          "lowest_daily_inr": 29500,
+          "lowest_daily_date": "2026-12-30",
+          "below_min": true
+        },
+        {
+          "week_index": 6,
+          "week_start": "2027-01-05",
+          "week_end": "2027-01-11",
+          "opening_inr": 54500,
+          "inflows_inr": 210000,
+          "outflows_inr": 110500,
+          "closing_inr": 154000,
+          "lowest_daily_inr": -8000,
+          "lowest_daily_date": "2027-01-07",
+          "below_min": true
+        },
+        {
+          "week_index": 7,
+          "week_start": "2027-01-12",
+          "week_end": "2027-01-18",
+          "opening_inr": 154000,
+          "inflows_inr": 55000,
+          "outflows_inr": 30000,
+          "closing_inr": 179000,
+          "lowest_daily_inr": 154000,
+          "lowest_daily_date": "2027-01-12",
+          "below_min": false
+        },
+        {
+          "week_index": 8,
+          "week_start": "2027-01-19",
+          "week_end": "2027-01-25",
+          "opening_inr": 179000,
+          "inflows_inr": 100000,
+          "outflows_inr": 68000,
+          "closing_inr": 211000,
+          "lowest_daily_inr": 179000,
+          "lowest_daily_date": "2027-01-19",
+          "below_min": false
+        }
+      ],
+      "first_breach_date": "2026-12-30",
+      "lowest_balance_inr": -8000,
+      "lowest_balance_date": "2027-01-07"
+    },
+    "uc3_hotel_moved": {
+      "note": "UC3 step 1: T004 date 2027-01-08 -> 2027-01-04",
+      "weeks": [
+        {
+          "week_index": 1,
+          "week_start": "2026-12-01",
+          "week_end": "2026-12-07",
+          "opening_inr": 240000,
+          "inflows_inr": 55000,
+          "outflows_inr": 92500,
+          "closing_inr": 202500,
+          "lowest_daily_inr": 202500,
+          "lowest_daily_date": "2026-12-07",
+          "below_min": false
+        },
+        {
+          "week_index": 2,
+          "week_start": "2026-12-08",
+          "week_end": "2026-12-14",
+          "opening_inr": 202500,
+          "inflows_inr": 55000,
+          "outflows_inr": 113000,
+          "closing_inr": 144500,
+          "lowest_daily_inr": 144500,
+          "lowest_daily_date": "2026-12-14",
+          "below_min": false
+        },
+        {
+          "week_index": 3,
+          "week_start": "2026-12-15",
+          "week_end": "2026-12-21",
+          "opening_inr": 144500,
+          "inflows_inr": 150000,
+          "outflows_inr": 68000,
+          "closing_inr": 226500,
+          "lowest_daily_inr": 194500,
+          "lowest_daily_date": "2026-12-15",
+          "below_min": false
+        },
+        {
+          "week_index": 4,
+          "week_start": "2026-12-22",
+          "week_end": "2026-12-28",
+          "opening_inr": 226500,
+          "inflows_inr": 55000,
+          "outflows_inr": 30000,
+          "closing_inr": 251500,
+          "lowest_daily_inr": 226500,
+          "lowest_daily_date": "2026-12-22",
+          "below_min": false
+        },
+        {
+          "week_index": 5,
+          "week_start": "2026-12-29",
+          "week_end": "2027-01-04",
+          "opening_inr": 251500,
+          "inflows_inr": 175000,
+          "outflows_inr": 240000,
+          "closing_inr": 186500,
+          "lowest_daily_inr": 41500,
+          "lowest_daily_date": "2026-12-30",
+          "below_min": true
+        },
+        {
+          "week_index": 6,
+          "week_start": "2027-01-05",
+          "week_end": "2027-01-11",
+          "opening_inr": 186500,
+          "inflows_inr": 90000,
+          "outflows_inr": 110500,
+          "closing_inr": 166000,
+          "lowest_daily_inr": 124000,
+          "lowest_daily_date": "2027-01-07",
+          "below_min": false
+        },
+        {
+          "week_index": 7,
+          "week_start": "2027-01-12",
+          "week_end": "2027-01-18",
+          "opening_inr": 166000,
+          "inflows_inr": 55000,
+          "outflows_inr": 30000,
+          "closing_inr": 191000,
+          "lowest_daily_inr": 166000,
+          "lowest_daily_date": "2027-01-12",
+          "below_min": false
+        },
+        {
+          "week_index": 8,
+          "week_start": "2027-01-19",
+          "week_end": "2027-01-25",
+          "opening_inr": 191000,
+          "inflows_inr": 100000,
+          "outflows_inr": 68000,
+          "closing_inr": 223000,
+          "lowest_daily_inr": 191000,
+          "lowest_daily_date": "2027-01-19",
+          "below_min": false
+        }
+      ],
+      "first_breach_date": "2026-12-30",
+      "lowest_balance_inr": 41500,
+      "lowest_balance_date": "2026-12-30"
+    },
+    "uc3_hotel_moved_and_reduced": {
+      "note": "UC3 step 2: T004 amount 120,000 -> 110,000",
+      "weeks": [
+        {
+          "week_index": 1,
+          "week_start": "2026-12-01",
+          "week_end": "2026-12-07",
+          "opening_inr": 240000,
+          "inflows_inr": 55000,
+          "outflows_inr": 92500,
+          "closing_inr": 202500,
+          "lowest_daily_inr": 202500,
+          "lowest_daily_date": "2026-12-07",
+          "below_min": false
+        },
+        {
+          "week_index": 2,
+          "week_start": "2026-12-08",
+          "week_end": "2026-12-14",
+          "opening_inr": 202500,
+          "inflows_inr": 55000,
+          "outflows_inr": 113000,
+          "closing_inr": 144500,
+          "lowest_daily_inr": 144500,
+          "lowest_daily_date": "2026-12-14",
+          "below_min": false
+        },
+        {
+          "week_index": 3,
+          "week_start": "2026-12-15",
+          "week_end": "2026-12-21",
+          "opening_inr": 144500,
+          "inflows_inr": 150000,
+          "outflows_inr": 68000,
+          "closing_inr": 226500,
+          "lowest_daily_inr": 194500,
+          "lowest_daily_date": "2026-12-15",
+          "below_min": false
+        },
+        {
+          "week_index": 4,
+          "week_start": "2026-12-22",
+          "week_end": "2026-12-28",
+          "opening_inr": 226500,
+          "inflows_inr": 55000,
+          "outflows_inr": 30000,
+          "closing_inr": 251500,
+          "lowest_daily_inr": 226500,
+          "lowest_daily_date": "2026-12-22",
+          "below_min": false
+        },
+        {
+          "week_index": 5,
+          "week_start": "2026-12-29",
+          "week_end": "2027-01-04",
+          "opening_inr": 251500,
+          "inflows_inr": 165000,
+          "outflows_inr": 240000,
+          "closing_inr": 176500,
+          "lowest_daily_inr": 41500,
+          "lowest_daily_date": "2026-12-30",
+          "below_min": true
+        },
+        {
+          "week_index": 6,
+          "week_start": "2027-01-05",
+          "week_end": "2027-01-11",
+          "opening_inr": 176500,
+          "inflows_inr": 90000,
+          "outflows_inr": 110500,
+          "closing_inr": 156000,
+          "lowest_daily_inr": 114000,
+          "lowest_daily_date": "2027-01-07",
+          "below_min": false
+        },
+        {
+          "week_index": 7,
+          "week_start": "2027-01-12",
+          "week_end": "2027-01-18",
+          "opening_inr": 156000,
+          "inflows_inr": 55000,
+          "outflows_inr": 30000,
+          "closing_inr": 181000,
+          "lowest_daily_inr": 156000,
+          "lowest_daily_date": "2027-01-12",
+          "below_min": false
+        },
+        {
+          "week_index": 8,
+          "week_start": "2027-01-19",
+          "week_end": "2027-01-25",
+          "opening_inr": 181000,
+          "inflows_inr": 100000,
+          "outflows_inr": 68000,
+          "closing_inr": 213000,
+          "lowest_daily_inr": 181000,
+          "lowest_daily_date": "2027-01-19",
+          "below_min": false
+        }
+      ],
+      "first_breach_date": "2026-12-30",
+      "lowest_balance_inr": 41500,
+      "lowest_balance_date": "2026-12-30"
+    },
+    "uc4_sharma_moved": {
+      "note": "UC4: T002 date 2026-12-15 -> 2026-12-22",
+      "weeks": [
+        {
+          "week_index": 1,
+          "week_start": "2026-12-01",
+          "week_end": "2026-12-07",
+          "opening_inr": 240000,
+          "inflows_inr": 55000,
+          "outflows_inr": 92500,
+          "closing_inr": 202500,
+          "lowest_daily_inr": 202500,
+          "lowest_daily_date": "2026-12-07",
+          "below_min": false
+        },
+        {
+          "week_index": 2,
+          "week_start": "2026-12-08",
+          "week_end": "2026-12-14",
+          "opening_inr": 202500,
+          "inflows_inr": 55000,
+          "outflows_inr": 113000,
+          "closing_inr": 144500,
+          "lowest_daily_inr": 144500,
+          "lowest_daily_date": "2026-12-14",
+          "below_min": false
+        },
+        {
+          "week_index": 3,
+          "week_start": "2026-12-15",
+          "week_end": "2026-12-21",
+          "opening_inr": 144500,
+          "inflows_inr": 100000,
+          "outflows_inr": 68000,
+          "closing_inr": 176500,
+          "lowest_daily_inr": 144500,
+          "lowest_daily_date": "2026-12-15",
+          "below_min": false
+        },
+        {
+          "week_index": 4,
+          "week_start": "2026-12-22",
+          "week_end": "2026-12-28",
+          "opening_inr": 176500,
+          "inflows_inr": 105000,
+          "outflows_inr": 30000,
+          "closing_inr": 251500,
+          "lowest_daily_inr": 226500,
+          "lowest_daily_date": "2026-12-22",
+          "below_min": false
+        },
+        {
+          "week_index": 5,
+          "week_start": "2026-12-29",
+          "week_end": "2027-01-04",
+          "opening_inr": 251500,
+          "inflows_inr": 55000,
+          "outflows_inr": 240000,
+          "closing_inr": 66500,
+          "lowest_daily_inr": 41500,
+          "lowest_daily_date": "2026-12-30",
+          "below_min": true
+        },
+        {
+          "week_index": 6,
+          "week_start": "2027-01-05",
+          "week_end": "2027-01-11",
+          "opening_inr": 66500,
+          "inflows_inr": 210000,
+          "outflows_inr": 110500,
+          "closing_inr": 166000,
+          "lowest_daily_inr": 4000,
+          "lowest_daily_date": "2027-01-07",
+          "below_min": true
+        },
+        {
+          "week_index": 7,
+          "week_start": "2027-01-12",
+          "week_end": "2027-01-18",
+          "opening_inr": 166000,
+          "inflows_inr": 55000,
+          "outflows_inr": 30000,
+          "closing_inr": 191000,
+          "lowest_daily_inr": 166000,
+          "lowest_daily_date": "2027-01-12",
+          "below_min": false
+        },
+        {
+          "week_index": 8,
+          "week_start": "2027-01-19",
+          "week_end": "2027-01-25",
+          "opening_inr": 191000,
+          "inflows_inr": 100000,
+          "outflows_inr": 68000,
+          "closing_inr": 223000,
+          "lowest_daily_inr": 191000,
+          "lowest_daily_date": "2027-01-19",
+          "below_min": false
+        }
+      ],
+      "first_breach_date": "2026-12-30",
+      "lowest_balance_inr": 4000,
+      "lowest_balance_date": "2027-01-07"
+    }
+  },
+  "affordability": {
+    "uc5_salaries": {
+      "on_date": "2026-12-30",
+      "scheduled_tx_id": "T007",
+      "extra_amount_inr": 0,
+      "balance_before_inr": 251500,
+      "balance_after_inr": 41500,
+      "affordable": true,
+      "above_min": false,
+      "shortfall_to_min_inr": 8500
+    }
+  }
+}
