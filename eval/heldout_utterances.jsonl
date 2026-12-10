@@ -1,0 +1,15 @@
+{"text": "Put in a 9,500 rupee payment to Kumar Dairy on 12 December", "intent": "add_transaction", "entities": {"amount_inr": 9500, "date": "2026-12-12", "direction": "outflow", "counterparty": "Kumar Dairy"}}
+{"text": "We'll receive 60k from Green Leaf Cafe on 3rd January", "intent": "add_transaction", "entities": {"amount_inr": 60000, "date": "2027-01-03", "direction": "inflow", "counterparty": "Green Leaf Cafe"}}
+{"text": "Pay Ramesh 15000 for the new mixer next Monday", "intent": "add_transaction", "entities": {"amount_inr": 15000, "date": "2026-12-07", "direction": "outflow"}}
+{"text": "Push the Techpark Canteen payment to 28 December", "intent": "update_transaction", "entities": {"counterparty": "Techpark Canteen", "date": "2026-12-28"}}
+{"text": "The oven repair will actually cost 70k", "intent": "update_transaction", "entities": {"amount_inr": 70000, "category": "equipment"}}
+{"text": "Remove the GST entry", "intent": "delete_transaction", "entities": {"category": "tax"}}
+{"text": "How does my cash look over the next 6 weeks?", "intent": "show_forecast", "entities": {"horizon_weeks": 6}}
+{"text": "Give me the cash projection", "intent": "show_forecast", "entities": {}}
+{"text": "Is there enough in the bank to pay the electricity bill on 10th?", "intent": "check_affordability", "entities": {"category": "utilities", "date": "2026-12-10"}}
+{"text": "Can I afford to buy a 2 lakh oven on 20 December?", "intent": "check_affordability", "entities": {"amount_inr": 200000, "date": "2026-12-20"}}
+{"text": "Tell me about week 7", "intent": "query_week", "entities": {"week_index": 7}}
+{"text": "We have 3,10,000 in the bank right now", "intent": "set_opening_balance", "entities": {"amount_inr": 310000}}
+{"text": "Keep at least 1 lakh as a safety buffer", "intent": "set_min_balance", "entities": {"amount_inr": 100000}}
+{"text": "Book me a flight to Goa", "intent": "out_of_scope", "entities": {}}
+{"text": "Tell me a joke", "intent": "out_of_scope", "entities": {}}
