@@ -51,7 +51,7 @@ with right:
     st.title("📈 Forecast")
     f = st.session_state.last_forecast
     if f:
-        df = pd.DataFrame([{"Week": w.week_index, "Closing (₹)": w.closing_inr,
+        df = pd.DataFrame([{"Week": f"W{w.week_index}", "Closing (₹)": w.closing_inr,
                             "Lowest (₹)": w.lowest_daily_inr, "Minimum (₹)": f.request.min_balance_inr}
                            for w in f.weeks]).set_index("Week")
         st.line_chart(df)

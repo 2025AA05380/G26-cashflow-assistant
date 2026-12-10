@@ -14,3 +14,17 @@ def test_formatting_round_trips_through_extraction():
 
 def test_dash_ranges_are_not_negative_amounts():
     assert extract_amounts("Weeks 3-8 change") == []
+
+
+def test_preview_without_opening_balance_asks_for_it():
+    """Regression: the CLI preview said 'No weekly closing balance changes' when no forecast existed."""
+    import datetime as dt
+    from cashflow.contracts import (Category, Direction, ResponseKind, ResponsePlan, SessionState,
+                                    Transaction)
+    from cashflow.response import TemplateResponder
+    tx = Transaction(tx_id="T004", direction=Direction.INFLOW, category=Category.RECEIVABLE,
+                     amount_inr=120000, date=dt.date(2027, 1, 4))
+    plan = ResponsePlan(kind=ResponseKind.CONFIRM_CHANGE, session=SessionState(session_id="c"),
+                        transaction=tx, diff=None)
+    reply = TemplateResponder().render(plan)
+    assert "opening balance" in reply.text and "No weekly" not in reply.text and reply.guard_passed

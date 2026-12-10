@@ -124,8 +124,14 @@ def _forecast_lines(f) -> list[str]:
     return lines
 
 
+NEED_BALANCE = ("I can't show the effect on the forecast yet, because I don't know your opening "
+                "balance. Please tell me your current bank balance first.")
+
+
 def _diff_lines(d) -> list[str]:
-    if not d or not d.weeks:
+    if d is None:  # no forecast possible: opening balance not given yet
+        return [NEED_BALANCE]
+    if not d.weeks:
         return ["No weekly closing balance changes."]
     return [f"Week {w.week_index}: {inr(w.before_closing_inr)} → {inr(w.after_closing_inr)} "
             f"({'+' if w.delta_inr > 0 else '-'}{inr(abs(w.delta_inr))})" for w in d.weeks]
@@ -161,8 +167,7 @@ class TemplateResponder:
             out.append("Apply this change? (yes / no)")
         elif k == ResponseKind.CHANGE_APPLIED:
             out.append("Done." + (f" Saved: {_tx(p.transaction)}." if p.transaction else ""))
-            if p.diff:
-                out += _diff_lines(p.diff)
+            out += _diff_lines(p.diff)
             if p.forecast:
                 out += _forecast_lines(p.forecast)[-2:] if p.forecast.lowest_balance_inr < 0 \
                     else _forecast_lines(p.forecast)[-1:]
