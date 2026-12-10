@@ -1,6 +1,9 @@
-"""Entry point: python -m cashflow.store.init_db  (M3 implements; must be idempotent)."""
-import sys
+"""python -m cashflow.store.init_db  — create the SQLite DB and seed it once (idempotent)."""
+from cashflow.config import Settings
+from cashflow.store import SQLiteLedgerRepository
 
 if __name__ == "__main__":
-    print("init_db not implemented yet (M3).", file=sys.stderr)
-    sys.exit(0)  # do not break setup_lab.sh before M3 lands
+    s = Settings.from_env()
+    repo = SQLiteLedgerRepository(s.db_path)
+    print(f"DB ready at {s.db_path}: ledger version {repo.version()}, "
+          f"{len(repo.list_all())} transactions")
