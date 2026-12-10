@@ -11,14 +11,16 @@ An NLU layer turns each message into a validated intent plus entities (`NLUResul
 ## Quick start (local, no GPU, no LLM)
 
 ```bash
-python -m venv .venv && source .venv/bin/activate   # Python 3.11 or 3.12
+python -m venv .venv && source .venv/bin/activate   # Windows: py -3.12 -m venv .venv  then  .venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env                                # LLM_MODE=rules by default
 python data/seed.py                                 # writes data/seed_ledger.json
 PYTHONPATH=src python -m cashflow.store.init_db     # creates SQLite (idempotent)
 python -m pytest -q                                 # tests
-PYTHONPATH=src python -m cashflow.ui.cli            # chat in the terminal
-PYTHONPATH=src streamlit run src/cashflow/ui/streamlit_app.py
+python chat.py                                      # chat in the terminal
+streamlit run src/cashflow/ui/streamlit_app.py      # web UI with chart
+python eval/run_eval.py --mode rules --repeats 3    # metrics
+python scripts/make_transcripts.py                  # regenerate transcripts
 ```
 
 ## LLM modes
