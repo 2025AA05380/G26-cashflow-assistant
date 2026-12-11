@@ -1,0 +1,9 @@
+| Metric | lab (mean of 3) |
+|---|---|
+| Intent accuracy (42 utterances) | 78.6% |
+| Slot F1 (annotated slots) | 1.000 |
+| Task completion (13 scenarios) | 53.8% |
+| Numeric guard pass rate | 72.0% |
+| Latency p50 / p95 (ms) | 75.4 / 86.3 |
+
+Data: eval/labelled_utterances.jsonl. Saved /workspace/G26-cashflow-assistant-main/eval/results/lab_20261211_071442.json

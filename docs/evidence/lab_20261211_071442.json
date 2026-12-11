@@ -1,0 +1,42 @@
+{
+  "mode": "lab",
+  "model": "qwen2.5:3b",
+  "repeats": 3,
+  "n_utterances": 42,
+  "n_scenarios": 13,
+  "runs": [
+    {
+      "intent_accuracy": 0.7857142857142857,
+      "slot_f1": 1.0,
+      "task_completion": 0.5384615384615384,
+      "guard_pass_rate": 0.72,
+      "latency_p50_ms": 74.919613005477,
+      "latency_p95_ms": 84.10590399580542
+    },
+    {
+      "intent_accuracy": 0.7857142857142857,
+      "slot_f1": 1.0,
+      "task_completion": 0.5384615384615384,
+      "guard_pass_rate": 0.72,
+      "latency_p50_ms": 75.42695800657384,
+      "latency_p95_ms": 85.67521900113206
+    },
+    {
+      "intent_accuracy": 0.7857142857142857,
+      "slot_f1": 1.0,
+      "task_completion": 0.5384615384615384,
+      "guard_pass_rate": 0.72,
+      "latency_p50_ms": 75.92055799614172,
+      "latency_p95_ms": 89.20131900231354
+    }
+  ],
+  "mean": {
+    "intent_accuracy": 0.7857142857142857,
+    "slot_f1": 1.0,
+    "task_completion": 0.5384615384615384,
+    "guard_pass_rate": 0.72,
+    "latency_p50_ms": 75.42237633606419,
+    "latency_p95_ms": 86.327480666417
+  },
+  "data": "eval/labelled_utterances.jsonl"
+}
