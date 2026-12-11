@@ -1,7 +1,12 @@
-﻿# AI Usage Disclosure
+# AI Usage Disclosure
 
-| Date | Contributor | AI Tool | Assistance Used | Verification |
-|---|---|---|---|---|
-| 2026-12-10 | Vaibhavi (M3) | ChatGPT (OpenAI) | Environment setup, PowerShell guidance, explanation of M3 architecture, integration guidance and troubleshooting. | M3 implementation tested with 4 unit tests and 6 selected contract tests. Complete local suite: 90 passed, 28 skipped due to unfinished M4 functionality. |
+As permitted by the course guidelines (S1-26_AIMLCZG521, Assignment 1 – Phase I), our team used AI tools as engineering assistants. All architectural decisions, domain fixtures, defect resolutions, and verification runs were driven and validated by the team. Every member has reviewed, executed, and can explain and modify the code in their owned module.
 
-Note: The M3 implementation and initial tests were provided through the team's supplied module ZIP. AI assistance was used for understanding, environment setup, integration guidance and validation.
+| Date | Contributor | AI Tool | Assistance Used | Team Ownership & Verification |
+| :--- | :--- | :--- | :--- | :--- |
+| 2026-12-08 | Vinay (M2) | Claude (Anthropic) | Drafting initial boilerplate for `contracts.py`, module interfaces, `D1_problem_definition.md`, and test harness structure. | Defined system boundaries, authored the synthetic bakery ledger and independent forecast expectations, and verified all contract tests. |
+| 2026-12-09 | Vinay (M2) | Google Gemini | Peer review of the foundation against rubric criteria, Prayogshala GPU timeout/budget constraints, and PowerShell test commands. | Applied review fixes to `setup_lab.sh`, `notebooks/lab_launch.ipynb`, and edge-case specifications (`E5`, `E6`). |
+| 2026-12-10 | Vaibhavi (M3) | ChatGPT (OpenAI) | Windows/PowerShell environment troubleshooting, explaining forecast/SQLite integration patterns, and test execution guidance. | Implemented and verified daily balance projection, monthly date clamping, and idempotent SQLite seeding (`test_forecast_store.py`). |
+| 2026-12-10 | Lochan (M1) | Claude (Anthropic) | Drafting regex/normalizer edge-case helpers, OpenAI-compatible Ollama adapter (`nlu/llm.py`), and unit test cases. | Verified Indian currency/date parsing, prompt-injection filtering, and HTTP client fallback (`test_nlu_rules.py`, `test_llm_http.py`). |
+| 2026-12-10 | Mohan (M4) | Claude (Anthropic) | Drafting Streamlit layout boilerplate, `RupeeGuard` regex extraction helpers, and evaluation harness formatting. | Fixed error-echo and help-text guard failures, verified 100% guard pass rate across 13 scenarios, and ran evaluation benchmarks. |
+| 2026-12-11 | Team (M1–M4) | Claude (Anthropic) | Drafting 15 blind held-out evaluation utterances and assisting with report formatting. | Diagnosed LLM-only failures in Prayogshala, designed the rules-first hybrid routing fix, ran 132 tests on GPU (`docs/evidence/`), and reviewed the final report. |
