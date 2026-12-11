@@ -28,3 +28,14 @@ def test_preview_without_opening_balance_asks_for_it():
                         transaction=tx, diff=None)
     reply = TemplateResponder().render(plan)
     assert "opening balance" in reply.text and "No weekly" not in reply.text and reply.guard_passed
+
+
+def test_every_reply_kind_passes_the_guard_with_an_empty_plan():
+    """Regression (found in the lab LLM run): the HELP reply contained an example
+    amount ("40k") that is not in any plan, so every HELP reply failed the guard."""
+    from cashflow.contracts import ResponseKind, ResponsePlan, SessionState
+    from cashflow.response import TemplateResponder
+    for kind in ResponseKind:
+        plan = ResponsePlan(kind=kind, session=SessionState(session_id="g", opening_balance_inr=240000))
+        reply = TemplateResponder().render(plan)
+        assert reply.guard_passed, f"{kind.value}: {reply.text!r}"

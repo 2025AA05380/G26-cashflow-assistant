@@ -208,7 +208,7 @@ class TemplateResponder:
             out.append("I can only help with your business cash-flow forecast: adding, changing or "
                        "removing payments, and checking balances.")
         elif k == ResponseKind.HELP:
-            out.append("Try: 'Forecast the next 8 weeks', 'Add rent of 40k on the 5th every month', "
+            out.append("Try: 'Forecast the next 8 weeks', 'Add a payment to Packwell Packaging', "
                        "'Move the Sharma invoice to 22 December', 'Can I pay salaries on the 30th?'.")
         else:  # INFO and anything else
             out += errs or ["OK."]

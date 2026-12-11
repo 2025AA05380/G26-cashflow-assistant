@@ -15,7 +15,9 @@ import re
 from pydantic import ValidationError
 
 from cashflow.contracts import DialogueStatus, Intent, NLUResult, SessionState
-from cashflow.nlu.rules import RulesNLU
+from cashflow.nlu.rules import INJECTION, RulesNLU
+
+UNKNOWN = (Intent.HELP, Intent.OUT_OF_SCOPE)
 
 PROMPT = """You label messages for a small-business cash-flow assistant.
 Return ONLY a JSON object: {"intent": <one of %s>, "counterparty": <name or null>}
@@ -44,6 +46,8 @@ class LLMNLU:
 
     def parse(self, text: str, session: SessionState) -> NLUResult:
         base = self.fallback.parse(text, session)  # deterministic numbers and dates
+        if base.intent not in UNKNOWN or INJECTION.search(text):
+            return base  # rules recognised it (or it is an injection attempt): no LLM call
         for _ in range(2):  # first try + one retry
             try:
                 data = self._ask(text, session)
